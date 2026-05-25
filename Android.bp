@@ -156,6 +156,7 @@ cc_defaults {
 
 libvixl_visibility = [
     "//art:__subpackages__",
+    "//frameworks/libs/binary_translation/cpu_emulation/vixl_tests:__subpackages__",
 ]
 
 // Defaults for the libvixl[d] libraries
